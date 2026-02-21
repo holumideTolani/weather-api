@@ -80,3 +80,55 @@ p{
     font-weight: bold;
 
 }
+
+/* Mobile Responsive Fix */
+
+@media (max-width: 768px) {
+
+    .cityInput{
+        width: 90%;
+        font-size: 1.5rem;
+    }
+
+    button[type="submit"]{
+        font-size: 1.2rem;
+        padding: 10px 15px;
+        width: 90%;
+    }
+
+    .card{
+        padding: 25px;
+        min-width: 90%;
+        margin: 10px;
+    }
+
+    h1{
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .cityDisplay,
+    .tempDisplay{
+        font-size: 2.2rem;
+        text-align: center;
+    }
+
+    .descDisplay{
+        font-size: 1.5rem;
+        text-align: center;
+    }
+
+    .weatherEmoji{
+        font-size: 4rem;
+    }
+
+    .errorDisplay{
+        font-size: 1.5rem;
+        text-align: center;
+    }
+
+    p{
+        font-size: 1.2rem;
+        text-align: center;
+    }
+}
